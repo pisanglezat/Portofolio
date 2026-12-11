@@ -18,13 +18,8 @@ Kumpulan website yang pernah saya kerjakan bersama tim. Repository ini menampilk
 
 | Project | Preview | Source Code |
 |---|---|---|
-| Website 01 | Screenshot akan ditambahkan | [Lihat source](Website-01/source-code/) |
-| Website 02 | Screenshot akan ditambahkan | [Lihat source](Website-02/source-code/) |
-| Website 03 | Screenshot akan ditambahkan | [Lihat source](Website-03/source-code/) |
-| Website 04 | Screenshot akan ditambahkan | [Lihat source](Website-04/source-code/) |
-| Website 05 | Screenshot akan ditambahkan | [Lihat source](Website-05/source-code/) |
-| Website 06 | Screenshot akan ditambahkan | [Lihat source](Website-06/source-code/) |
-| Website 07 | Screenshot akan ditambahkan | [Lihat source](Website-07/source-code/) |
+| coffejn354 | Screenshot akan ditambahkan | [Lihat source](coffejn354/source-code/) |
+| Dhoco Malang | Screenshot akan ditambahkan | [Lihat source](Dhoco-Malang/source-code/) |
+| thearwedding | Screenshot akan ditambahkan | [Lihat source](thearwedding/source-code/) |
 
-> Catatan: Sebagian proyek dikerjakan bersama tim. Source code akan ditambahkan setelah file proyek dan screenshot tersedia serta diperiksa agar tidak menyertakan password, API key, data pengguna, atau informasi rahasia lainnya.
-
+> Catatan: Sebagian proyek dikerjakan bersama tim. Sebelum dipublikasikan, source code diperiksa agar tidak menyertakan password, API key, data pengguna, database produksi, atau informasi rahasia lainnya.
