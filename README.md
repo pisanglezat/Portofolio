@@ -7,9 +7,14 @@ Saat ini saya sedang memperluas pengetahuan di bidang pemrograman, jaringan komp
 👨‍💻 Tentang Saya
 
 🎓 Siswa SMK yang memiliki minat di bidang Teknologi Informasi.
+
 🌐 Tertarik pada jaringan komputer dan infrastruktur IT.
+
 🖥️ Mempelajari sistem operasi dan administrasi sistem.
+
 🔐 Memiliki ketertarikan pada keamanan siber dan analisis jaringan.
+
 🛠️ Senang mengeksplorasi berbagai tools dan teknologi.
+
 📚 Terus mengembangkan kemampuan melalui praktik dan pembelajaran mandiri.
 
